@@ -1,4 +1,4 @@
-# System Audit Tool
+# Kitty_usb
 
 A portable system auditing tool designed to collect and review endpoint information. The script can be stored and executed directly from a USB drive without requiring an internet connection.
 
