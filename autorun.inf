@@ -1,0 +1,4 @@
+[autorun]
+open=kitty_usb.bat
+icon=kitty_usb.ico
+label=Kitty_USB
