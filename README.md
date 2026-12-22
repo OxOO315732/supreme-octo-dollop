@@ -2,7 +2,7 @@
 
 A portable system auditing tool designed to collect and review endpoint information. The script can be stored and executed directly from a USB drive without requiring an internet connection.
 
-## Features
+Features
 
 - System Information: Collects essential system and hardware information.
 - User Account Information: Retrieves information about the current user account.
@@ -13,7 +13,7 @@ A portable system auditing tool designed to collect and review endpoint informat
 - USB Portability: Can be stored and executed directly from a USB flash drive.
 - Offline Operation: Works without an internet connection or external services.
 
-## Usage
+Usage
 
 1. Copy the script to a USB flash drive.
 2. Connect the USB drive to the target computer.
@@ -21,7 +21,7 @@ A portable system auditing tool designed to collect and review endpoint informat
 4. Collect the required system and security information.
 5. Review the audit results.
 
-## Purpose
+Purpose
 
 The tool helps IT and Information Security teams streamline endpoint auditing, collect system information, and verify the presence of essential security software.
 
